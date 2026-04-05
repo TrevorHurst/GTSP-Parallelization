@@ -19,13 +19,13 @@ The goal of this project is to implement three distinct algorithms from scratch:
 ### A. Core Architecture
 * **Chromosome Representation:** A two-part chromosome. The first half represents the order of traversal through each group; the second half represents which specific individual from the group to visit.
 * **Fitness Function:** The total length of the path created by traversing the individuals selected from each group in the proposed order. (Lower is better).
-* **Population Size:** Initial testing will begin with ~100 individuals, subject to experimental tuning.
+* **Population Size:** A population will contain 100 individuals as measured with experimental tuning this is the best.
 * **Elitism:** Implemented. The best individual(s) will automatically carry over to the next generation.
 * **GA Type:** Generational GA.
 
 ### B. Initialization & Termination
 * **Initial Population:** Generated randomly, though alternative heuristics may be explored for comparison.
-* **Termination Condition:** The algorithm will terminate using a combination approach: either when the population converges (variance of fitness values is within 1%) OR after a maximum number of generations is reached, whichever comes first.
+* **Termination Condition:** The algorithm will terminate after a maximum number of generations, the number for which may be increased subject to problem size.
 
 ### C. Operators & Rates
 * **Selection Techniques:** 1. Tournament Selection
@@ -35,6 +35,7 @@ The goal of this project is to implement three distinct algorithms from scratch:
 * **Mutation (Rate: 1-5%):**
     1. Swap Mutation
     2. Greedy Insert Mutation
+    3. Local search node mutation
 
 ---
 
