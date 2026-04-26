@@ -1,0 +1,13 @@
+Program / Configuration,Best Tour,Avg Tour,Std Dev,Error %,Avg Time (s),Avg Iterations
+SGA: Roulette + SCX + 2-Opt,125.53,125.53,0.0,0.00%,1.74,502.0
+SGA: Roulette + SCX + Swap,125.53,125.53,0.0,0.00%,1.33,509.0
+SGA: Tournament + SCX + 2-Opt,125.53,125.53,0.0,0.00%,1.83,502.0
+SGA: Tournament + SCX + Swap,125.53,125.53,0.0,0.00%,1.52,507.0
+SGA: Tournament + OX + 2-Opt,125.53,125.53,0.0,0.00%,1.89,502.0
+SGA: Roulette + OX + 2-Opt,125.53,125.53,0.0,0.00%,2.99,502.0
+SGA: Tournament + OX + Swap,125.53,125.53,0.0,0.00%,2.84,621.0
+SGA: Roulette + OX + Swap,221.13,265.98,35.46,76.15%,12.66,4567.0
+SA: Perturbation 2 (2-Opt),1737.53,1982.17,152.45,1284.11%,0.81,68800.0
+FHC: Perturbation 2 (2-Opt),1742.22,1911.55,100.46,1287.84%,0.17,15000.0
+SA: Perturbation 1 (Swap),2007.87,2146.63,142.69,1499.45%,0.55,68800.0
+FHC: Perturbation 1 (Swap),2404.01,2613.14,160.93,1815.02%,0.11,15000.0

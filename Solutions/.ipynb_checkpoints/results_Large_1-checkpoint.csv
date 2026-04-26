@@ -1,0 +1,13 @@
+Program / Configuration,Best Tour Length,Average Tour Length (5 runs),Avg Generations / Iterations
+SA: Perturbation 1 (Swap),36178.06,39095.45,68800.0
+SA: Perturbation 2 (2-Opt),29207.57,30019.79,68800.0
+FHC: Perturbation 1 (Swap),42507.36,47604.4,15000.0
+FHC: Perturbation 2 (2-Opt),30286.85,30463.98,15000.0
+SGA: Tournament + SCX + Swap,22907.33,23523.32,3028.0
+SGA: Tournament + SCX + 2-Opt,21657.56,21689.81,1254.0
+SGA: Roulette + SCX + Swap,23392.79,24384.13,860.0
+SGA: Roulette + SCX + 2-Opt,21707.92,21788.98,1267.0
+SGA: Tournament + OX + Swap,22978.33,23566.64,1630.0
+SGA: Tournament + OX + 2-Opt,21657.56,21678.07,1424.0
+SGA: Roulette + OX + Swap,58009.74,61349.03,4804.0
+SGA: Roulette + OX + 2-Opt,21718.69,22178.73,1534.0
